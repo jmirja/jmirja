@@ -1,8 +1,8 @@
 <div align="center">
+  
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mirja+Adnan+Hossain&fontSize=80)
 
-# Hi 👋, I'm Mirja Adnan Hossain
-
-### Software Engineer | .NET | Angular
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=Full+Stack+Software+Engineer;Tech+enthusiast;Building+cool+things)
 
 </div>
 
@@ -33,3 +33,4 @@
 ### 📊 GitHub Stats
 
 ![jmirja's Streak](https://github-readme-streak-stats.herokuapp.com/?user=jmirja&theme=tokyonight&hide_border=false)
+

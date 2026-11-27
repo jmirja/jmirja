@@ -32,4 +32,4 @@
 
 ### 📊 GitHub Stats
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=jmirja)](https://git.io/streak-stats)
+![jmirja's Streak](https://github-readme-streak-stats.herokuapp.com/?user=jmirja&theme=tokyonight&hide_border=false)
